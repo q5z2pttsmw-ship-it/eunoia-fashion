@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eunoia - Fashion Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="container">
+        <div class="logo">Eunoia</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Trang Chủ</a></li>
+                <li><a href="#products">Sản Phẩm</a></li>
+                <li><a href="#about">Giới Thiệu</a></li>
+                <li><a href="#contact">Liên Hệ</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" onclick="toggleMenu()"></div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1>EUNOIA</h1>
+        <p>Thời trang thanh lịch – định hình phong cách riêng</p>
+        <a href="#products" class="btn">Khám phá bộ sưu tập</a>
+    </div>
+</section>
+
+<section class="categories">
+    <h2>Danh mục sản phẩm</h2>
+
+    <div class="category-list">
+        <div class="category-item">
+            <img src="images/ao.jpg" alt="Áo">
+            <h3>Áo</h3>
+        </div>
+
+        <div class="category-item">
+            <img src="images/quan.jpg" alt="Quần">
+            <h3>Quần</h3>
+        </div>
+
+        <div class="category-item">
+            <img src="images/vay.jpg" alt="Váy">
+            <h3>Váy</h3>
+        </div>
+
+        <div class="category-item">
+            <img src="images/phukien.jpg" alt="Phụ kiện">
+            <h3>Phụ kiện</h3>
+        </div>
+    </div>
+</section>
+
+<section class="gender">
+    <div class="gender-box male">
+        <h2>Nam</h2>
+        <p>Phong cách hiện đại & nam tính</p>
+    </div>
+
+    <div class="gender-box female">
+        <h2>Nữ</h2>
+        <p>Thanh lịch & tinh tế</p>
+    </div>
+</section>
+
+<!-- Products -->
+<section id="products" class="products container">
+    <h2>Sản Phẩm Mới</h2>
+    <div class="product-list">
+        <div class="product-card">
+            <img src="images/product1.jpg" alt="Product 1">
+            <h3>Áo Nữ Thanh Lịch</h3>
+            <p>₫699,000</p>
+        </div>
+        <div class="product-card">
+            <img src="images/product2.jpg" alt="Product 2">
+            <h3>Quần Jean Cá Tính</h3>
+            <p>₫499,000</p>
+        </div>
+        <div class="product-card">
+            <img src="images/product3.jpg" alt="Product 3">
+            <h3>Áo khoác nam</h3>
+            <p>₫899,000</p>
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about" class="about container">
+    <h2>Về Eunoia</h2>
+    <p>Eunoia là thương hiệu thời trang hướng đến phong cách thanh lịch, hiện đại. Chúng tôi tin rằng mỗi bộ trang phục là một biểu hiện của cá tính riêng.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact container">
+    <h2>Liên Hệ Với Chúng Tôi</h2>
+    <form>
+        <input type="text" placeholder="Họ & Tên" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Tin nhắn..." required></textarea>
+        <button type="submit" class="btn">Gửi</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Eunoia Fashion. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
